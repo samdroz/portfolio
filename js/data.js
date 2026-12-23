@@ -67,6 +67,7 @@ const portfolioData = {
       { name: "Git", icon: "git-branch", desc: "Version control & collaborative branch workflows" },
       { name: "GitHub", icon: "github", desc: "Open-source repositories, PRs & GitHub Pages" },
       { name: "VS Code", icon: "terminal", desc: "Primary IDE, debugging & extension workflow" },
+      { name: "Google Antigravity", icon: "sparkles", desc: "AI-assisted development, debugging & testing" },
       { name: "LM Studio", icon: "box", desc: "Local LLM evaluation, testing & quantization" }
     ]
   },
